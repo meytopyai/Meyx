@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meyx | Cyber Fantasy Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-scene" aria-hidden="true">
+      <div class="stars"></div>
+      <div class="mountains mountains-back"></div>
+      <div class="mountains mountains-front"></div>
+      <div class="orb orb-left"></div>
+      <div class="orb orb-right"></div>
+    </div>
+
+    <main class="app-shell">
+      <header class="hero glass">
+        <div>
+          <p class="eyebrow">Meyx • Future Productivity Realm</p>
+          <h1>Cyber-Fantasy Command Homepage</h1>
+          <p class="subtext">
+            Technology and magic converge in a premium dashboard where holographic intelligence,
+            immersive task systems, and cosmic knowledge cards shape your workflow.
+          </p>
+        </div>
+        <button class="cta">Launch Control Center</button>
+      </header>
+
+      <section class="center-stage">
+        <div class="carousel-wrap glass">
+          <div class="carousel-head">
+            <h2>Interactive Category Gateway</h2>
+            <div class="controls">
+              <button class="nav-btn" id="prevBtn" aria-label="Previous card">←</button>
+              <button class="nav-btn" id="nextBtn" aria-label="Next card">→</button>
+            </div>
+          </div>
+
+          <div class="carousel" id="carousel">
+            <article class="category-card" data-title="Quest Planner" data-desc="Strategic missions, milestones, and sprint rituals with intelligent foresight.">
+              <h3>Quest Planner</h3>
+              <p>Adaptive timelines and ritual loops for high-impact execution.</p>
+              <span>Phase Sync 93%</span>
+            </article>
+
+            <article class="category-card" data-title="Signal Vault" data-desc="Encrypted knowledge artifacts with magical indexing and relevance tracing.">
+              <h3>Signal Vault</h3>
+              <p>Secure notes, lore snippets, and pinned command references.</p>
+              <span>127 Artifacts</span>
+            </article>
+
+            <article class="category-card" data-title="Neural Focus" data-desc="Ambient focus engine, habit resonance and deep-work streak balancing.">
+              <h3>Neural Focus</h3>
+              <p>Cognitive mode controls and daily momentum tracking.</p>
+              <span>6h 42m Deep Mode</span>
+            </article>
+
+            <article class="category-card" data-title="Arcane Analytics" data-desc="Performance heatmaps and crystal-clear trend models for strategic planning.">
+              <h3>Arcane Analytics</h3>
+              <p>Visual pulse metrics for goals, routines, and project energy.</p>
+              <span>+18% Weekly Output</span>
+            </article>
+
+            <article class="category-card" data-title="Guild Board" data-desc="Team channels with holographic updates and real-time mission assignments.">
+              <h3>Guild Board</h3>
+              <p>Collaborative streams, ownership maps, and synced notifications.</p>
+              <span>9 Active Missions</span>
+            </article>
+          </div>
+
+          <div class="carousel-caption glass-soft" id="carouselCaption">
+            <h4>Quest Planner</h4>
+            <p>
+              Strategic missions, milestones, and sprint rituals with intelligent foresight.
+            </p>
+          </div>
+        </div>
+
+        <aside class="assistant-panel glass">
+          <h2>AI Hologram Assistant</h2>
+          <div class="hologram-stage">
+            <div class="ring ring-1"></div>
+            <div class="ring ring-2"></div>
+            <div class="platform"></div>
+            <div class="ai-figure">
+              <div class="hair"></div>
+              <div class="headphones"></div>
+              <div class="head"></div>
+              <div class="body"></div>
+              <div class="arm arm-left"></div>
+              <div class="arm arm-right"></div>
+              <div class="sphere"></div>
+            </div>
+          </div>
+          <p>
+            Luma, your cyber oracle, channels tactical insight through a glowing data sphere.
+          </p>
+        </aside>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="widget glass">
+          <h3>Task Matrix</h3>
+          <ul>
+            <li><span>Optimize onboarding flow</span><b>High</b></li>
+            <li><span>Deploy crystal cache layer</span><b>Mid</b></li>
+            <li><span>Review neural sprint report</span><b>Low</b></li>
+          </ul>
+        </article>
+
+        <article class="widget glass">
+          <h3>Habit Reactor</h3>
+          <div class="habit-bars">
+            <div><label>Deep Work</label><i style="--value: 88%"></i></div>
+            <div><label>Reading</label><i style="--value: 64%"></i></div>
+            <div><label>Fitness</label><i style="--value: 72%"></i></div>
+          </div>
+        </article>
+
+        <article class="widget glass">
+          <h3>Neon Notes</h3>
+          <p>
+            “Refine card transitions for tactile motion. Keep glow restrained for premium contrast.”
+          </p>
+          <button class="mini-btn">Open Notes</button>
+        </article>
+
+        <article class="widget glass">
+          <h3>Planner Rune</h3>
+          <p>Wednesday, March 11 • 4 strategic blocks aligned</p>
+          <div class="planner-days">
+            <span class="active">Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="books-showcase glass">
+        <div class="books-head">
+          <h2>Fantasy Knowledge Library</h2>
+          <button class="mini-btn">Explore Collection</button>
+        </div>
+
+        <div class="book-row">
+          <article class="book-card">
+            <div class="cover">AETHER CODEX</div>
+            <h4>The Aether Codex</h4>
+            <p>Systems magic, neural architecture, and strategic rituals.</p>
+            <div class="book-meta">
+              <span>★★★★★</span>
+              <button>Unlock</button>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="cover">LUMEN PROTOCOL</div>
+            <h4>Lumen Protocol</h4>
+            <p>Design language for luminous interfaces and dark harmony.</p>
+            <div class="book-meta">
+              <span>★★★★☆</span>
+              <button>Unlock</button>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="cover">OBSIDIAN ATLAS</div>
+            <h4>Obsidian Atlas</h4>
+            <p>A tactical compendium for productivity guild masters.</p>
+            <div class="book-meta">
+              <span>★★★★★</span>
+              <button>Unlock</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="divider"></div>
+        <div class="footer-grid">
+          <p>© 2026 Meyx Platform. Crafted for futuristic creators.</p>
+          <div class="socials">
+            <a href="#">X</a>
+            <a href="#">Dribbble</a>
+            <a href="#">Behance</a>
+            <a href="#">GitHub</a>
+          </div>
+          <p>Contact: command@meyx.io • +00 1234 567 890</p>
+        </div>
+      </footer>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
